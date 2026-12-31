@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">NEXO — Building my own future.</title>
+  <desc id="desc">Monochrome midnight-inspired banner with a subtle light animation and the words 2027 — A new chapter begins.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090909"/><stop offset=".58" stop-color="#141414"/><stop offset="1" stop-color="#080808"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#bdbdbd" stop-opacity=".12"/><stop offset="1" stop-color="#111" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line"><stop stop-color="#111"/><stop offset=".5" stop-color="#969696"/><stop offset="1" stop-color="#111"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="19" fill="url(#bg)" stroke="#535353" stroke-opacity=".6"/>
+  <ellipse cx="600" cy="150" rx="490" ry="155" fill="url(#light)"/>
+  <g fill="none" stroke="#9b9b9b" stroke-opacity=".08" stroke-width="1">
+    <path d="M0 279 540 174M0 306 540 174M130 320 540 174M360 320 540 174M1200 279 660 174M1200 306 660 174M1070 320 660 174M840 320 660 174"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <path d="M600 35 604 45 614 49 604 53 600 63 596 53 586 49 596 45Z" fill="#d5d5d5">
+      <animate attributeName="opacity" values=".45;1;.45" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <text x="605" y="141" fill="#f2f2f2" font-family="Georgia, 'Times New Roman', serif" font-size="84" letter-spacing="18">NEXO</text>
+    <path d="M365 165H835" stroke="url(#line)"/>
+    <text x="600" y="201" fill="#e2e2e2" font-size="22" letter-spacing="2">BUILDING MY OWN FUTURE.</text>
+    <text x="600" y="262" fill="#bcbcbc" font-size="19" letter-spacing="1">2027 — A new chapter begins.</text>
+  </g>
+  <circle cx="365" cy="165" r="2" fill="#fff" opacity=".55">
+    <animate attributeName="cx" values="365;835;365" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.7;0;.7;0" dur="12s" repeatCount="indefinite"/>
+  </circle>
+</svg>
